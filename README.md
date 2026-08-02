@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**SAIC-IITBHU/SAIC-IITBHU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Student Alumni Interaction Cell (SAIC)
+### IIT (BHU), Varanasi
 
-Here are some ideas to get you started:
+*Connect • Engage • Celebrate*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## About
+
+The **Student Alumni Interaction Cell (SAIC)** is the official student body of **IIT (BHU), Varanasi** that strengthens the bond between students, alumni, and industry through meaningful initiatives, collaborations, and events.
+
+Our GitHub hosts the open-source projects, websites, automation tools, and technical infrastructure built and maintained by the SAIC tech team.
+
+---
+
+## Currently Working On
+
+- 🌐 Official Websites
+- 🎓 Confluentia
+- ⚙️ Internal Tools
+- 📊 Event Management Platforms
+- 🤖 Automation & AI Projects
+
+---
+
+## Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,typescript,python,cpp,mongodb,postgres,docker,git,github,tailwind,vercel" />
+</p>
+
+---
+
+<div align="center">
+
+**Building meaningful connections that last beyond graduation.**
+
+</div>
